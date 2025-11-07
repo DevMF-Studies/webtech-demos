@@ -1,0 +1,61 @@
+body {
+    background-color: silver;
+    color: maroon;
+    font-family: monospace, 'cursive';
+    margin: 0;
+}
+
+header {
+    background-color: white;
+    color: maroon;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    display: inline-block;
+    animation: move-left-to-right 10s linear infinite;
+}
+
+.nav {
+    background-color: #CCCCCC;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+nav a {
+    color: maroon;
+    margin: 0 15px;
+    text-decoration: none;
+
+}
+
+main, header {
+    padding: 20px;
+    
+}
+
+/* Extra Time Extra Features */
+
+@keyframes move-left-to-right {
+    0% {
+        transform: translateX(-240%);
+    }
+
+    25% {
+        transform: translateX(0%);
+    }
+
+    50% {
+        transform: translateX(240%);
+    }
+
+    75% {
+        transform: translateX(0%);
+    }
+
+    100% {
+        transform: translateX(-240%);
+    }
+}
